@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💖 Happy Friendship Day Sofia 💖</title>
+    <style>
+        :root {
+            --pink: #ff6b9d;
+            --purple: #c44dff;
+            --sky: #7ec8e3;
+            --glass-bg: rgba(255, 255, 255, 0.15);
+            --glass-border: rgba(255, 255, 255, 0.3);
+            --text: #fff;
+            --shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #ff9bc1 0%, #c44dff 30%, #7ec8e3 60%, #ff6b9d 100%);
+            background-size: 400% 400%;
+            animation: gradientShift 12s ease infinite;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+            position: relative;
+            -webkit-tap-highlight-color: transparent;
+            user-select: none;
+        }
+
+        @keyframes gradientShift {
+            0% {
+                background-position: 0% 50%;
+            }
+            25% {
+                background-position: 100% 0%;
+            }
+            50% {
+                background-position: 100% 100%;
+            }
+            75% {
+                background-position: 0% 100%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        /* Floating elements */
+        .floating-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+
+        .floating-item {
+            position: absolute;
+            bottom: -60px;
+            animation: floatUp linear infinite;
+            font-size: 24px;
+            opacity: 0.8;
+            pointer-events: none;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(0) rotate(0deg) scale(0.5);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.9;
+            }
+            90% {
+                opacity: 0.7;
+            }
+            100% {
+                transform: translateY(-110vh) rotate(720deg) scale(1.4);
+                opacity: 0;
+            }
+        }
+
+        @keyframes floatUpSlow {
+            0% {
+                transform: translateY(0) rotate(0deg) scale(0.3);
+                opacity: 0;
+            }
+            15% {
+                opacity: 0.8;
+            }
+            85% {
+                opacity: 0.5;
+            }
+            100% {
+                transform: translateY(-110vh) rotate(360deg) scale(1.2);
+                opacity: 0;
+            }
+        }
+
+        .star {
+            animation-name: floatUpSlow;
+        }
+
+        /* Main wrapper */
+        .main-wrapper {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            max-width: 500px;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        /* Page container */
+        .page {
+            display: none;
+            width: 100%;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            animation: fadeSlideIn 0.5s ease;
+        }
+        .page.active {
+            display: flex;
+        }
+
+        @keyframes fadeSlideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Glass card */
+        .glass-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 30px 24px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            width: 100%;
+            max-width: 450px;
+            color: var(--text);
+            transition: all 0.3s ease;
+        }
+
+        .glass-card h1 {
+            font-size: 1.8rem;
+            margin-bottom: 12px;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            line-height: 1.3;
+        }
+        .glass-card h2 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            opacity: 0.95;
+            line-height: 1.4;
+        }
+        .glass-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+        .glass-card p {
+            font-size: 1rem;
+            line-height: 1.7;
+            margin: 8px 0;
+            opacity: 0.9;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 14px 28px;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            font-size: 1.1rem;
+            font-weight: 700;
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1.2);
+            margin: 8px;
+            text-decoration: none;
+            color: #fff;
+            background: linear-gradient(135deg, #ff6b9d, #c44dff);
+            box-shadow: 0 6px 20px rgba(196, 77, 255, 0.4);
+            position: relative;
+            overflow: hidden;
+            letter-spacing: 0.5px;
+            min-width: 120px;
+        }
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(196, 77, 255, 0.6);
+        }
+        .btn:active {
+            transform: scale(0.95);
+            transition: all 0.1s ease;
+        }
+        .btn-small {
+            padding: 10px 20px;
+            font-size: 0.95rem;
+        }
+        .btn-outline {
+            background: transparent;
+            border: 2px solid rgba(255, 255, 255, 0.7);
+            box-shadow: none;
+        }
+        .btn-outline:hover {
+            background: rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 25px rgba(255, 255, 255, 0.3);
+        }
+        .btn-danger {
+            background: linear-gradient(135deg, #ff4757, #ff6b81);
+            box-shadow: 0 6px 20px rgba(255, 71, 87, 0.4);
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse {
+            0%,
+            100% {
+                box-shadow: 0 6px 20px rgba(255, 71, 87, 0.4);
+            }
+            50% {
+                box-shadow: 0 6px 40px rgba(255, 71, 87, 0.8), 0 0 60px rgba(255, 71, 87, 0.4);
+            }
+        }
+
+        /* Popup */
+        .popup-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: fadeIn 0.2s ease;
+        }
+        .popup-overlay.hidden {
+            display: none;
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+        .popup-box {
+            background: rgba(30, 30, 60, 0.95);
+            backdrop-filter: blur(30px);
+            -webkit-backdrop-filter: blur(30px);
+            border: 2px solid rgba(255, 255, 255, 0.4);
+            border-radius: 20px;
+            padding: 25px 20px;
+            text-align: center;
+            color: #fff;
+            max-width: 350px;
+            width: 90%;
+            animation: bounceIn 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+        }
+        @keyframes bounceIn {
+            0% {
+                transform: scale(0.3);
+                opacity: 0;
+            }
+            50% {
+                transform: scale(1.05);
+            }
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+        .popup-box .emoji {
+            font-size: 3rem;
+            display: block;
+            margin-bottom: 10px;
+        }
+        .popup-box p {
+            font-size: 1.15rem;
+            margin: 8px 0;
+            line-height: 1.5;
+        }
+        .popup-close {
+            margin-top: 12px;
+            padding: 10px 25px;
+            border-radius: 30px;
+            border: none;
+            cursor: pointer;
+            background: linear-gradient(135deg, #ff6b9d, #c44dff);
+            color: #fff;
+            font-weight: 700;
+            font-size: 1rem;
+        }
+
+        /* Progress bar */
+        .progress-container {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            height: 22px;
+            margin: 15px 0;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, #ff6b9d, #c44dff, #7ec8e3);
+            background-size: 200% 100%;
+            animation: shimmer 2s linear infinite;
+            border-radius: 20px;
+            width: 0%;
+            transition: width 0.3s ease;
+        }
+        @keyframes shimmer {
+            0% {
+                background-position: 200% 0;
+            }
+            100% {
+                background-position: -200% 0;
+            }
+        }
+
+        /* Shake */
+        .shake {
+            animation: shake 0.6s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+        }
+        @keyframes shake {
+            0%,
+            100% {
+                transform: translateX(0);
+            }
+            10%,
+            30%,
+            50%,
+            70%,
+            90% {
+                transform: translateX(-8px);
+            }
+            20%,
+            40%,
+            60%,
+            80% {
+                transform: translateX(8px);
+            }
+        }
+
+        /* Typing cursor */
+        .typing-cursor::after {
+            content: '|';
+            animation: blink 0.7s infinite;
+            color: #fff;
+            font-weight: bold;
+        }
+        @keyframes blink {
+            0%,
+            100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0;
+            }
+        }
+
+        /* Confetti canvas */
+        #confetti-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 50;
+        }
+
+        /* Music button */
+        .music-btn {
+            position: fixed;
+            top: 15px;
+            right: 15px;
+            z-index: 200;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: 2px solid rgba(255, 255, 255, 0.5);
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            cursor: pointer;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            transition: all 0.3s ease;
+        }
+        .music-btn:hover {
+            background: rgba(255, 255, 255, 0.35);
+            transform: scale(1.1);
+        }
+
+        /* Responsive */
+        @media (max-width: 480px) {
+            .glass-card {
+                padding: 20px 16px;
+                border-radius: 18px;
+            }
+            .glass-card h1 {
+                font-size: 1.4rem;
+            }
+            .glass-card h2 {
+                font-size: 1.1rem;
+            }
+            .glass-card h3 {
+                font-size: 1rem;
+            }
+            .btn {
+                padding: 12px 22px;
+                font-size: 0.95rem;
+            }
+            .floating-item {
+                font-size: 18px;
+            }
+        }
+
+        /* Escape button styles */
+        .escape-btn {
+            position: relative;
+            transition: all 0.15s ease-out;
+        }
+
+        /* Roast output */
+        .roast-output {
+            font-size: 1.2rem;
+            min-height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 12px;
+            margin: 10px 0;
+            animation: popIn 0.3s ease;
+        }
+        @keyframes popIn {
+            0% {
+                transform: scale(0.8);
+                opacity: 0;
+            }
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        /* Final page special */
+        .final-message {
+            font-size: 1.5rem;
+            font-weight: 700;
+            animation: glow 2s ease-in-out infinite;
+        }
+        @keyframes glow {
+            0%,
+            100% {
+                text-shadow: 0 0 20px #fff, 0 0 40px #ff6b9d, 0 0 60px #c44dff;
+            }
+            50% {
+                text-shadow: 0 0 30px #fff, 0 0 60px #ff6b9d, 0 0 90px #c44dff, 0 0 120px #ff6b9d;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Floating Elements Container -->
+    <div class="floating-container" id="floatingContainer"></div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Music Toggle Button -->
+    <button class="music-btn" id="musicBtn" title="Music ON/OFF">🎵</button>
+
+    <!-- Popup Overlay (hidden by default) -->
+    <div class="popup-overlay hidden" id="popupOverlay">
+        <div class="popup-box" id="popupBox">
+            <span class="emoji" id="popupEmoji">😂</span>
+            <p id="popupText">Popup message</p>
+            <button class="popup-close" onclick="closePopup()">OK 😊</button>
+        </div>
+    </div>
+
+    <!-- Main Wrapper -->
+    <div class="main-wrapper" id="mainWrapper">
+
+        <!-- PAGE 1: Welcome -->
+        <div class="page active" id="page1">
+            <div class="glass-card">
+                <h1>💖 Happy Friendship Day Sofia 💖</h1>
+                <p style="font-size:0.9rem; margin:15px 0;">⚠️ <strong>सावधान!</strong><br>यह वेबसाइट सिर्फ़ <strong>Sofia</strong> के लिए बनाई गई है।<br>अगर कोई और देख रहा है...<br>तो कृपया पहले मुस्कुरा दीजिए। 😂</p>
+                <button class="btn" onclick="goToPage(2)" style="font-size:1.2rem; padding:16px 35px;">👉 चलो शुरू करें 😎</button>
+            </div>
+        </div>
+
+        <!-- PAGE 2: Typing Message -->
+        <div class="page" id="page2">
+            <div class="glass-card">
+                <div id="typingText" class="typing-cursor" style="text-align:left; min-height:200px; font-size:1rem; line-height:1.8;"></div>
+                <button class="btn" id="typingNextBtn" style="display:none; margin-top:15px;" onclick="goToPage(3)">😂 दोस्ती टेस्ट शुरू करो</button>
+            </div>
+        </div>
+
+        <!-- PAGE 3: Natkhat Question -->
+        <div class="page" id="page3">
+            <div class="glass-card">
+                <h3>Sofia कितनी नटखट है? 😏</h3>
+                <button class="btn btn-outline" onclick="showNatkhatPopup(0)">😇 बिल्कुल नहीं</button>
+                <button class="btn btn-outline" onclick="showNatkhatPopup(1)">😏 थोड़ी सी</button>
+                <button class="btn btn-outline" onclick="showNatkhatPopup(2)">😂 बहुत ज़्यादा</button>
+                <button class="btn btn-outline" onclick="showNatkhatPopup(3)">👑 नटखट की रानी</button>
+                <button class="btn" style="margin-top:20px;" onclick="goToPage(4)">➡️ आगे बढ़ो</button>
+            </div>
+        </div>
+
+        <!-- PAGE 4: Friendship Scanner -->
+        <div class="page" id="page4">
+            <div class="glass-card">
+                <h3>🔍 Friendship Scanner</h3>
+                <div class="progress-container">
+                    <div class="progress-bar" id="progressBar" style="width:0%;"></div>
+                </div>
+                <p id="scanMessage" style="font-size:0.9rem;">🔍 स्कैन शुरू हो रहा है...</p>
+                <div id="scanResult" style="display:none;">
+                    <p style="font-size:2rem; font-weight:900; color:#ffdd57;">██████████</p>
+                    <p style="font-size:2.5rem; font-weight:900; color:#ff6b9d;">1000000%</p>
+                    <p style="font-size:1.3rem;">🏆<br>बधाई हो!<br>आपको आधिकारिक रूप से<br>👑 <strong>नटखट दोस्त की रानी</strong><br>घोषित किया जाता है। 😂</p>
+                    <button class="btn" onclick="goToPage(5)">➡️ आगे बढ़ो</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGE 5: Who Talks More -->
+        <div class="page" id="page5">
+            <div class="glass-card">
+                <h3>सबसे ज़्यादा बातें कौन करता है? 😂</h3>
+                <button class="btn btn-outline" onclick="talkPopup('sofia')">🙋 Sofia</button>
+                <button class="btn btn-outline" onclick="talkPopup('bibek')">🙋 Bibek</button>
+                <button class="btn btn-outline" onclick="talkPopup('both')">📱 दोनों</button>
+                <button class="btn btn-outline" onclick="talkPopup('network')">😂 Network</button>
+                <button class="btn" style="margin-top:20px;" onclick="goToPage(6)">➡️ आगे बढ़ो</button>
+            </div>
+        </div>
+
+        <!-- PAGE 6: Don't Press Button -->
+        <div class="page" id="page6">
+            <div class="glass-card" id="dontPressCard">
+                <h3>⚠️ एक चेतावनी ⚠️</h3>
+                <button class="btn btn-danger" id="dontPressBtn" onclick="dontPressAction()">🚫 इसे मत दबाना</button>
+                <p style="font-size:0.8rem; margin-top:10px; opacity:0.7;">(गंभीरता से, मत दबाना 😏)</p>
+                <button class="btn btn-small" style="margin-top:20px;" onclick="goToPage(7)">➡️ आगे बढ़ो</button>
+            </div>
+        </div>
+
+        <!-- PAGE 7: Catch Me Button -->
+        <div class="page" id="page7">
+            <div class="glass-card" style="min-height:280px; position:relative;">
+                <h3>😂 मुझे पकड़ो!</h3>
+                <p id="catchCounter" style="font-size:0.9rem;">कोशिशें: 0 / 5</p>
+                <button class="btn escape-btn" id="escapeBtn" onclick="catchMeClick()" style="position:relative; z-index:10;">😂 मुझे पकड़ो</button>
+                <p id="catchSuccess" style="display:none; font-size:1.1rem; color:#ffdd57; margin-top:10px;">🥳 पकड़ लिया! तुम जीत गए!</p>
+                <button class="btn btn-small" id="catchNextBtn" style="display:none; margin-top:15px;" onclick="goToPage(8)">➡️ आगे बढ़ो</button>
+            </div>
+        </div>
+
+        <!-- PAGE 8: Roast Machine -->
+        <div class="page" id="page8">
+            <div class="glass-card">
+                <h3>🤣 Roast Machine</h3>
+                <div class="roast-output" id="roastOutput">😂 बटन दबाओ रोस्ट के लिए!</div>
+                <button class="btn" onclick="generateRoast()">🤣 Roast करो!</button>
+                <button class="btn btn-small" style="margin-top:15px;" onclick="goToPage(9)">➡️ फाइनल सरप्राइज 🎉</button>
+            </div>
+        </div>
+
+        <!-- PAGE 9: Final Celebration -->
+        <div class="page" id="page9">
+            <div class="glass-card" style="background:rgba(255,255,255,0.1);">
+                <h1 class="final-message">❤️<br>Happy Friendship Day Sofia ❤️</h1>
+                <p style="font-size:1.1rem; margin:15px 0;">ऑनलाइन दोस्ती से शुरू हुई ये पहचान<br>आज एक खूबसूरत रिश्ता बन गई है। 💖</p>
+                <p style="font-size:0.9rem; opacity:0.8;">तुम जैसी हो, वैसी ही अच्छी हो।<br>नटखट, पागल, ड्रामेबाज़... पर सबसे प्यारी। 😂❤️</p>
+                <p style="font-size:1.5rem;">👑🥳🎉</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ============ GLOBAL STATE ============
+        let currentPage = 1;
+        let musicPlaying = false;
+        let audioCtx = null;
+        let musicInterval = null;
+        let escapeClicks = 0;
+        const totalPages = 9;
+
+        // ============ FLOATING ELEMENTS ============
+        function createFloatingElements() {
+            const container = document.getElementById('floatingContainer');
+            const emojis = ['❤️', '😂', '✨', '💖', '🤣', '⭐', '💕', '😍', '🌟', '💝', '🎀', '💗', '😄', '💘', '🌸', '💜', '🩷',
+                '💙', '🎉', '🥳'
+            ];
+
+            function spawnFloating() {
+                const el = document.createElement('span');
+                el.className = 'floating-item';
+                if (Math.random() < 0.25) el.classList.add('star');
+                el.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+                el.style.left = Math.random() * 95 + '%';
+                el.style.fontSize = (Math.random() * 22 + 14) + 'px';
+                el.style.animationDuration = (Math.random() * 8 + 6) + 's';
+                el.style.animationDelay = '0s';
+                container.appendChild(el);
+
+                // Remove after animation
+                const duration = parseFloat(el.style.animationDuration) * 1000;
+                setTimeout(() => {
+                    if (el.parentNode) el.parentNode.removeChild(el);
+                }, duration + 500);
+            }
+
+            // Spawn regularly
+            setInterval(spawnFloating, 600);
+            // Initial batch
+            for (let i = 0; i < 15; i++) {
+                setTimeout(spawnFloating, i * 200);
+            }
+        }
+
+        // ============ CONFETTI ============
+        const confettiCanvas = document.getElementById('confetti-canvas');
+        const confettiCtx = confettiCanvas.getContext('2d');
+        let confettiParticles = [];
+        let confettiActive = false;
+
+        function resizeConfettiCanvas() {
+            confettiCanvas.width = window.innerWidth;
+            confettiCanvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeConfettiCanvas);
+        resizeConfettiCanvas();
+
+        function spawnConfetti(count = 150) {
+            confettiActive = true;
+            confettiParticles = [];
+            for (let i = 0; i < count; i++) {
+                confettiParticles.push({
+                    x: Math.random() * confettiCanvas.width,
+                    y: Math.random() * confettiCanvas.height - confettiCanvas.height,
+                    w: Math.random() * 10 + 4,
+                    h: Math.random() * 6 + 3,
+                    color: ['#ff6b9d', '#c44dff', '#7ec8e3', '#ffdd57', '#ff4757', '#2ed573', '#ff9bc1', '#fff'][Math
+                        .floor(Math.random() * 8)
+                    ],
+                    vx: (Math.random() - 0.5) * 3,
+                    vy: Math.random() * 3 + 2,
+                    rotation: Math.random() * 360,
+                    rotSpeed: (Math.random() - 0.5) * 8,
+                    opacity: Math.random() * 0.8 + 0.2,
+                });
+            }
+        }
+
+        function updateConfetti() {
+            if (!confettiActive && confettiParticles.length === 0) return;
+            confettiCtx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+
+            for (let i = confettiParticles.length - 1; i >= 0; i--) {
+                const p = confettiParticles[i];
+                p.x += p.vx;
+                p.y += p.vy;
+                p.rotation += p.rotSpeed;
+                p.vy += 0.03; // gravity
+
+                confettiCtx.save();
+                confettiCtx.translate(p.x, p.y);
+                confettiCtx.rotate((p.rotation * Math.PI) / 180);
+                confettiCtx.globalAlpha = p.opacity;
+                confettiCtx.fillStyle = p.color;
+                confettiCtx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+                confettiCtx.restore();
+
+                if (p.y > confettiCanvas.height + 50) {
+                    confettiParticles.splice(i, 1);
+                }
+            }
+
+            if (confettiParticles.length === 0 && confettiActive) {
+                confettiActive = false;
+            }
+
+            requestAnimationFrame(updateConfetti);
+        }
+        updateConfetti();
+
+        function triggerConfetti(count = 150) {
+            spawnConfetti(count);
+        }
+
+        // ============ AUDIO SYSTEM ============
+        function initAudioContext() {
+            if (!audioCtx) {
+                audioCtx = new(window.AudioContext || window.webkitAudioContext)();
+            }
+        }
+
+        function playBeep(freq = 600, duration = 0.1, type = 'square') {
+            try {
+                initAudioContext();
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = type;
+                osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+                gain.gain.setValueAtTime(0.08, audioCtx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start(audioCtx.currentTime);
+                osc.stop(audioCtx.currentTime + duration);
+            } catch (e) {
+                // Silently fail
+            }
+        }
+
+        function playFunnySound() {
+            playBeep(400, 0.08, 'square');
+            setTimeout(() => playBeep(600, 0.08, 'square'), 80);
+            setTimeout(() => playBeep(800, 0.1, 'triangle'), 160);
+        }
+
+        function playErrorSound() {
+            playBeep(150, 0.25, 'sawtooth');
+        }
+
+        function playSuccessSound() {
+            playBeep(500, 0.1, 'triangle');
+            setTimeout(() => playBeep(700, 0.1, 'triangle'), 100);
+            setTimeout(() => playBeep(900, 0.15, 'triangle'), 200);
+        }
+
+        function startBackgroundMusic() {
+            if (musicPlaying) return;
+            initAudioContext();
+            musicPlaying = true;
+            document.getElementById('musicBtn').textContent = '🔊';
+
+            const notes = [262, 330, 392, 523, 392, 330, 262, 294, 349, 440, 349, 294, 262];
+            let noteIndex = 0;
+
+            function playNote() {
+                if (!musicPlaying) return;
+                try {
+                    const osc = audioCtx.createOscillator();
+                    const gain = audioCtx.createGain();
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(notes[noteIndex % notes.length], audioCtx.currentTime);
+                    gain.gain.setValueAtTime(0.03, audioCtx.currentTime);
+                    gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.4);
+                    osc.connect(gain);
+                    gain.connect(audioCtx.destination);
+                    osc.start(audioCtx.currentTime);
+                    osc.stop(audioCtx.currentTime + 0.4);
+                } catch (e) {}
+                noteIndex++;
+                musicInterval = setTimeout(playNote, 450);
+            }
+            playNote();
+        }
+
+        function stopBackgroundMusic() {
+            musicPlaying = false;
+            document.getElementById('musicBtn').textContent = '🎵';
+            if (musicInterval) clearTimeout(musicInterval);
+        }
+
+        function toggleMusic() {
+            if (musicPlaying) {
+                stopBackgroundMusic();
+            } else {
+                startBackgroundMusic();
+            }
+        }
+        document.getElementById('musicBtn').addEventListener('click', toggleMusic);
+
+        // ============ POPUP SYSTEM ============
+        function showPopup(emoji, text) {
+            document.getElementById('popupEmoji').textContent = emoji;
+            document.getElementById('popupText').textContent = text;
+            document.getElementById('popupOverlay').classList.remove('hidden');
+            playFunnySound();
+        }
+
+        function closePopup() {
+            document.getElementById('popupOverlay').classList.add('hidden');
+        }
+        document.getElementById('popupOverlay').addEventListener('click', function(e) {
+            if (e.target === this) closePopup();
+        });
+
+        // ============ PAGE NAVIGATION ============
+        function goToPage(pageNum) {
+            playBeep(500, 0.06, 'sine');
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            const targetPage = document.getElementById('page' + pageNum);
+            if (targetPage) {
+                targetPage.classList.add('active');
+                currentPage = pageNum;
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+                // Trigger page-specific logic
+                if (pageNum === 2) startTypingAnimation();
+                if (pageNum === 4) startScanner();
+                if (pageNum === 9) triggerFinalCelebration();
+                if (pageNum === 7) resetEscapeButton();
+            }
+        }
+
+        // ============ TYPING ANIMATION (PAGE 2) ============
+        const typingMessages = [
+            "हाय Sofia... 👋",
+            "",
+            "हम दोनों ऑनलाइन मिले थे...",
+            "लेकिन पता ही नहीं चला कि तुम मेरी सबसे अच्छी दोस्तों में से एक बन गई। ❤️",
+            "",
+            "सच कहूँ तो...",
+            "मैं अपनी गर्लफ्रेंड से जितनी बातें नहीं करता था,",
+            "उससे ज़्यादा तुमसे करता था। 😂",
+            "",
+            "घबराना मत...",
+            "ये सिर्फ Friendship Day वाला मज़ाक है। 🤣",
+            "",
+            "तुम थोड़ी नटखट हो 😏",
+            "थोड़ी पागल हो 🤪",
+            "और कभी-कभी बहुत ज़्यादा ड्रामा करती हो। 😂",
+            "",
+            "लेकिन...",
+            "इसी वजह से तुम इतनी अच्छी दोस्त हो। ❤️",
+        ];
+
+        function startTypingAnimation() {
+            const typingTextEl = document.getElementById('typingText');
+            const nextBtn = document.getElementById('typingNextBtn');
+            typingTextEl.innerHTML = '';
+            typingTextEl.classList.add('typing-cursor');
+            nextBtn.style.display = 'none';
+
+            let msgIndex = 0;
+            let charIndex = 0;
+            let currentMsg = typingMessages[msgIndex];
+
+            function typeChar() {
+                if (msgIndex >= typingMessages.length) {
+                    typingTextEl.classList.remove('typing-cursor');
+                    nextBtn.style.display = 'inline-block';
+                    return;
+                }
+                currentMsg = typingMessages[msgIndex];
+                if (charIndex < currentMsg.length) {
+                    typingTextEl.innerHTML += currentMsg.charAt(charIndex);
+                    charIndex++;
+                    setTimeout(typeChar, 35 + Math.random() * 25);
+                } else {
+                    // Line finished
+                    typingTextEl.innerHTML += '<br>';
+                    msgIndex++;
+                    charIndex = 0;
+                    setTimeout(typeChar, 120);
+                }
+            }
+            typeChar();
+        }
+
+        // ============ NATKHAT POPUPS (PAGE 3) ============
+        const natkhatPopups = [
+            { emoji: '😂', text: 'झूठ बोलने की भी हद होती है।' },
+            { emoji: '🤔', text: 'Google भी Confuse हो गया।' },
+            { emoji: '⏳', text: 'Truth Loading... 99%... फिर अटक गया।' },
+            { emoji: '👑', text: 'Natkhat Level Detected: OVER 9000! System Hang हो गया। 🤣' },
+        ];
+
+        function showNatkhatPopup(index) {
+            const popup = natkhatPopups[index];
+            showPopup(popup.emoji, popup.text);
+        }
+
+        // ============ FRIENDSHIP SCANNER (PAGE 4) ============
+        function startScanner() {
+            const progressBar = document.getElementById('progressBar');
+            const scanMessage = document.getElementById('scanMessage');
+            const scanResult = document.getElementById('scanResult');
+            progressBar.style.width = '0%';
+            scanResult.style.display = 'none';
+            scanMessage.style.display = 'block';
+
+            const messages = [
+                { percent: 10, text: '🔍 चैट हिस्ट्री चेक हो रही है...' },
+                { percent: 30, text: '😂 बकचोदी गिनी जा रही है...' },
+                { percent: 55, text: '☕ चाय वाली बातें ढूँढी जा रही हैं...' },
+                { percent: 75, text: '💖 दोस्ती का लेवल मापा जा रहा है...' },
+                { percent: 90, text: '🤣 नटखटपन कैलकुलेट हो रहा है...' },
+                { percent: 100, text: '✅ स्कैन पूरा!' },
+            ];
+
+            let msgIndex = 0;
+            let currentPercent = 0;
+
+            function updateScan() {
+                if (msgIndex < messages.length) {
+                    const target = messages[msgIndex];
+                    if (currentPercent < target.percent) {
+                        currentPercent += 1;
+                        progressBar.style.width = currentPercent + '%';
+                        scanMessage.textContent = messages[msgIndex].text;
+                        setTimeout(updateScan, 40);
+                    } else {
+                        msgIndex++;
+                        setTimeout(updateScan, 200);
+                    }
+                } else {
+                    progressBar.style.width = '100%';
+                    scanMessage.style.display = 'none';
+                    scanResult.style.display = 'block';
+                    playSuccessSound();
+                    triggerConfetti(80);
+                }
+            }
+            updateScan();
+        }
+
+        // ============ TALK MORE POPUPS (PAGE 5) ============
+        function talkPopup(who) {
+            const popups = {
+                sofia: { emoji: '😂', text: 'सच्चाई सामने आ गई! Sofia ही सबसे ज़्यादा बोलती है। कोई शक? 🤣' },
+                bibek: { emoji: '🙄', text: 'अरे वाह! झूठ बोलने की प्रैक्टिस कहाँ से की? 😂' },
+                both: { emoji: '📱', text: 'दोनों ही बराबर के बकचोद हैं! संतुलन बना हुआ है। ⚖️😂' },
+                network: { emoji: '📶', text: 'Network ने कहा: "मुझे माफ करो, मैं तो बस डेटा ले जाता हूँ।" 🤣' },
+            };
+            const p = popups[who];
+            showPopup(p.emoji, p.text);
+        }
+
+        // ============ DON'T PRESS (PAGE 6) ============
+        function dontPressAction() {
+            const card = document.getElementById('dontPressCard');
+            card.classList.add('shake');
+            playErrorSound();
+            setTimeout(() => card.classList.remove('shake'), 600);
+            showPopup('😂', 'मैंने मना किया था ना...\nअब मुस्कुराओ...\nवरना Friendship Police आ जाएगी। 🚔🤣');
+        }
+
+        // ============ ESCAPE BUTTON (PAGE 7) ============
+        function resetEscapeButton() {
+            escapeClicks = 0;
+            document.getElementById('catchCounter').textContent = 'कोशिशें: 0 / 5';
+            document.getElementById('catchSuccess').style.display = 'none';
+            document.getElementById('catchNextBtn').style.display = 'none';
+            const btn = document.getElementById('escapeBtn');
+            btn.style.position = 'relative';
+            btn.style.left = '0px';
+            btn.style.top = '0px';
+            btn.style.display = 'inline-block';
+            btn.textContent = '😂 मुझे पकड़ो';
+        }
+
+        document.getElementById('escapeBtn').addEventListener('mouseenter', function(e) {
+            if (escapeClicks >= 5) return;
+            moveEscapeButton(e);
+        });
+        document.getElementById('escapeBtn').addEventListener('touchstart', function(e) {
+            if (escapeClicks >= 5) return;
+            e.preventDefault();
+            moveEscapeButton(e);
+        }, { passive: false });
+
+        function moveEscapeButton(e) {
+            if (escapeClicks >= 5) return;
+            const btn = document.getElementById('escapeBtn');
+            const card = btn.parentElement;
+            const cardRect = card.getBoundingClientRect();
+            const btnRect = btn.getBoundingClientRect();
+
+            const maxX = cardRect.width - btnRect.width - 20;
+            const maxY = cardRect.height - btnRect.height - 20;
+
+            let newX, newY;
+            // Move away from cursor/touch
+            const clientX = e.clientX || (e.touches && e.touches[0].clientX) || cardRect.left + cardRect.width / 2;
+            const clientY = e.clientY || (e.touches && e.touches[0].clientY) || cardRect.top + cardRect.height / 2;
+
+            const currentX = btnRect.left - cardRect.left + btnRect.width / 2;
+            const currentY = btnRect.top - cardRect.top + btnRect.height / 2;
+
+            const dx = clientX - (cardRect.left + currentX);
+            const dy = clientY - (cardRect.top + currentY);
+
+            newX = currentX - dx * 1.5;
+            newY = currentY - dy * 1.5;
+
+            // Clamp
+            newX = Math.max(10, Math.min(newX, maxX));
+            newY = Math.max(10, Math.min(newY, maxY));
+
+            btn.style.position = 'absolute';
+            btn.style.left = newX + 'px';
+            btn.style.top = newY + 'px';
+            btn.style.transition = 'all 0.1s ease-out';
+            playBeep(300, 0.05, 'square');
+        }
+
+        function catchMeClick() {
+            escapeClicks++;
+            document.getElementById('catchCounter').textContent = 'कोशिशें: ' + escapeClicks + ' / 5';
+            playBeep(600, 0.08, 'triangle');
+
+            if (escapeClicks >= 5) {
+                document.getElementById('catchSuccess').style.display = 'block';
+                document.getElementById('catchNextBtn').style.display = 'inline-block';
+                const btn = document.getElementById('escapeBtn');
+                btn.style.position = 'relative';
+                btn.style.left = '0px';
+                btn.style.top = '0px';
+                btn.textContent = '🥳 पकड़ लिया!';
+                btn.style.background = 'linear-gradient(135deg, #2ed573, #7bed9f)';
+                playSuccessSound();
+                triggerConfetti(60);
+            } else if (escapeClicks < 5) {
+                // Still need more clicks, button should keep running
+                showPopup('😂', 'अभी तो ' + (5 - escapeClicks) + ' बार और भागूँगा! पकड़ो मुझे! 🏃💨');
+            }
+        }
+
+        // ============ ROAST MACHINE (PAGE 8) ============
+        const roasts = [
+            '😂 Sofia अभी Typing कर रही है...',
+            '👀 Seen करके गायब...',
+            '😎 Professional नटखट।',
+            '🔓 Unlimited बकचोदी Activated.',
+            '😊 Smile Loading... 78%',
+            '📶 Friendship Stronger Than WiFi.',
+            '⚠️ Warning: Sofia Detected.',
+            '🤪 Pagalpan Level: Expert',
+            '🍿 Drama Queen Mode: ON',
+            '💅 नटखटी एक्सपर्ट सर्टिफाइड।',
+            '😂 हँसी की कोई लिमिट नहीं है।',
+            '👑 Sofia = Friendship का Royal टुकड़ा।',
+            '🧠 Overthinking Machine: Activated',
+            '☕ Chai Pe Charcha Expert',
+            '📱 24/7 Online Doston Ki Rani',
+        ];
+
+        function generateRoast() {
+            const roastOutput = document.getElementById('roastOutput');
+            const randomRoast = roasts[Math.floor(Math.random() * roasts.length)];
+            roastOutput.textContent = randomRoast;
+            roastOutput.style.animation = 'none';
+            roastOutput.offsetHeight;
+            roastOutput.style.animation = 'popIn 0.3s ease';
+            playFunnySound();
+        }
+
+        // ============ FINAL CELEBRATION (PAGE 9) ============
+        function triggerFinalCelebration() {
+            triggerConfetti(300);
+            // Spawn extra confetti bursts
+            setTimeout(() => triggerConfetti(200), 1500);
+            setTimeout(() => triggerConfetti(200), 3000);
+            setTimeout(() => triggerConfetti(150), 4500);
+            // Play success fanfare
+            playSuccessSound();
+            setTimeout(() => playSuccessSound(), 1500);
+            setTimeout(() => playSuccessSound(), 3000);
+        }
+
+        // ============ INITIALIZATION ============
+        function init() {
+            createFloatingElements();
+            // Pre-trigger some confetti on page 1
+            setTimeout(() => triggerConfetti(40), 800);
+            // Add click sound to all buttons
+            document.addEventListener('click', function(e) {
+                if (e.target.closest('button') && !e.target.closest('#escapeBtn') && !e.target.closest(
+                        '#musicBtn') && !e.target.closest('.popup-close')) {
+                    if (!e.target.closest('#dontPressBtn')) {
+                        playBeep(550, 0.04, 'sine');
+                    }
+                }
+            });
+        }
+
+        init();
+        console.log('💖 Happy Friendship Day Sofia! 💖');
+        console.log('👑 नटखट दोस्त की रानी के लिए खास वेबसाइट तैयार है! 😂');
+    </script>
+</body>
+</html>
